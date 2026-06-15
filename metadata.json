@@ -1,0 +1,6 @@
+{
+  "name": "Universal Numerology Platform",
+  "description": "An all-in-one platform for calculating name energies, date readings, and event alignments with a beautiful dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

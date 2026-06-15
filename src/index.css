@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600;750&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Cormorant Garamond", "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-mystic-950: #050505;
+  --color-mystic-900: #0d0d0d;
+  --color-mystic-850: #121212;
+  --color-mystic-800: #222222;
+  --color-mystic-750: #2a2a2a;
+  --color-mystic-700: #3a3a3a;
+  --color-mystic-600: #93733c;
+  --color-mystic-500: #c5a059;
+  --color-mystic-400: #d6bb82;
+  --color-mystic-300: #e5d3ab;
+  --color-mystic-200: #e0d8cf;
+  --color-mystic-100: #eee8e0;
+  --color-mystic-50: #f7f4ef;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #050505;
+  color: #e0d8cf;
+}
+
+/* Custom scrollbars for a highly polished dashboard feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a059;
+}
+
